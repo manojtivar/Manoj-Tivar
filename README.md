@@ -45,8 +45,3 @@ My goal is to develop strong computational skills and apply them to biological a
 📫 Connect With Me at
 https://github.com/manojtivar
 
-
----
-
-Learning, exploring and building at the intersection of biology and computation.# Manoj-Tivar
-Personal profile and bioinformatics portfolio
