@@ -42,7 +42,8 @@ My goal is to develop strong computational skills and apply them to biological a
 - Contribute to open-source scientific projects.
 - Develop expertise in computational biology and genomics.
 
-📫 Connect With Me
+📫 Connect With Me at
+https://github.com/manojtivar
 
 
 ---
